@@ -8,6 +8,14 @@ This project follows semantic versioning.
 
 ### Added
 
+- A plate, `docs/drawings/plate.svg`: the host, its two graphics cards,
+  the `vfio-pci` binding, the guest VM with its driver, containers, and
+  disk, and this repository's reference configs and check scripts, drawn
+  on one page in the manner of an antique patent drawing, with a numbered
+  key in `docs/drawings/README.md` and a link from `README.md`. `AGENTS.md`
+  and `CLAUDE.md` gain the "keep the drawings current" rule (Engineering
+  Constitution 1.57.0, ADR-0008).
+
 ### Changed
 
 ### Fixed
