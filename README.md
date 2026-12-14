@@ -61,6 +61,9 @@ mutually-incompatible driver branch.
 ![Diagram: host GPU stays on its own driver; the second GPU is bound to vfio-pci at boot and passed through to the art VM, which runs its own NVIDIA driver, Docker, and nvidia-container-toolkit](assets/diagrams/how-it-works.svg)
 
 Full component/data-flow diagram: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md#component-diagram).
+The same setup as a one-page, patent-style drawing: the
+[plate](docs/drawings/plate.svg) and its
+[numbered key](docs/drawings/README.md).
 
 ## Why a VM Instead of a Driver Downgrade or Plain Docker-on-Host
 
